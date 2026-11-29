@@ -3,6 +3,7 @@ from urllib.parse import parse_qs, urlparse
 from html import escape
 import os
 
+
 professionals = [
     {"name": "Ravi Kumar", "service": "Plumber",
      "city": "Bangalore", "price": "₹300 onwards"},
